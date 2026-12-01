@@ -1,76 +1,157 @@
-# SSRN-Radar 2026-11-30 (Papiere seit 2026-10-26, 120 Treffer, Top 15)
+# SSRN-Radar 2026-12-01
 
-1. **Trended Momentum** (2026-11-19, Score 9.4)
-   https://doi.org/10.1017/s0022109026103275
-   Suchbegriffe: anomaly post-publication, carry strategy, commodity futures returns, currency returns predictability, return predictability futures, trading strategy out-of-sample, trend following
-   Drawing on cognitive psychology and behavioral theories of pattern recognition and heuristic processing, we offer a new perspective on momentum by highlighting how clear price trends shape investor expectations. Trend clarity (TC) materially strengthens momentum returns: the highest trend-clarity quintile earns annualized returns of 12.68%, compared with 6.90% for a conventional momentum strategy. We also show that TC affects momentum trading intensity within Hong and Stein’s (1999) multiperiod …
+Quelle: OpenAlex-API (SSRN, Fachgebiet Economics/Econometrics/Finance), vorsortiert nach Methodik-Stichworten; nur Abstracts.
 
-2. **Economic Fundamentals and Short-Run Exchange Rate Prediction: A Machine-Learning Perspective** (2026-11-04, Score 8.4)
+## Aktuell: Papiere seit 2026-10-27 (121 Treffer, Top 15)
+
+1. **A Century of Stock Market Liquidity and Trading Costs** (2026-10-27, Score 9.7)
+   https://doi.org/10.1111/fima.70074
+   Suchbegriffe: anomaly post-publication, carry strategy, seasonality returns, trading strategy out-of-sample, volatility risk premium
+   I assemble and examine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spreads are cyclical, especially during periods of market turmoil. The sum of half‐spreads and one‐way commissions, multiplied by annual turnover, estimates the aggregate cost of trading and drives a wedge between gross and net equity returns. This difference explains only a small part of the observed equity premium, though I show …
+
+2. **Prospect Theory and Currency Returns: Empirical Evidence** (2026-11-19, Score 9.4)
+   https://doi.org/10.1017/s0022109026103469
+   Suchbegriffe: carry strategy, commodity futures returns, currency returns predictability, return predictability futures, trading strategy out-of-sample, trend following, volatility risk premium
+   We empirically investigate the role of prospect theory in the foreign exchange market. A currency-level measure of prospect-theory value, constructed from the historical distribution of exchange rate returns, negatively forecasts future currency excess returns. A long–short strategy based on this measure yields approximately 5% per annum. Predictability is stronger when arbitrage is limited. Bank order flow is positively associated with prospect-theory value, with inter-dealer and proprietary tr…
+
+3. **Economic Fundamentals and Short-Run Exchange Rate Prediction: A Machine-Learning Perspective** (2026-11-04, Score 8.4)
    https://doi.org/10.1017/s0022109026103391
    Suchbegriffe: anomaly post-publication, carry strategy, currency returns predictability, trading strategy out-of-sample, volatility risk premium
    The exchange rate predictability puzzle—that fundamentals fail to forecast short-horizon exchange rate movements out of sample—has long resisted resolution. We show that fundamentals do matter, but their effects vary with global financial conditions. Using a rich set of country characteristics interacted with global state variables and machine-learning techniques to handle the high-dimensional data, we document that interactions between country characteristics and foreign exchange market volatil…
 
-3. **A Century of Stock Market Liquidity and Trading Costs** (2026-10-27, Score 8.1)
-   https://doi.org/10.1111/fima.70074
-   Suchbegriffe: anomaly post-publication, seasonality returns, trading strategy out-of-sample, volatility risk premium
-   I assemble and examine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spreads are cyclical, especially during periods of market turmoil. The sum of half‐spreads and one‐way commissions, multiplied by annual turnover, estimates the aggregate cost of trading and drives a wedge between gross and net equity returns. This difference explains only a small part of the observed equity premium, though I show …
+4. **Trended Momentum** (2026-11-19, Score 6.4)
+   https://doi.org/10.1017/s0022109026103275
+   Suchbegriffe: anomaly post-publication, carry strategy, commodity futures returns, currency returns predictability, return predictability futures, trading strategy out-of-sample, trend following
+   Drawing on cognitive psychology and behavioral theories of pattern recognition and heuristic processing, we offer a new perspective on momentum by highlighting how clear price trends shape investor expectations. Trend clarity (TC) materially strengthens momentum returns: the highest trend-clarity quintile earns annualized returns of 12.68%, compared with 6.90% for a conventional momentum strategy. We also show that TC affects momentum trading intensity within Hong and Stein’s (1999) multiperiod …
 
-4. **Valuing the Invisible: Consequences of Institutional Investors' Climate Change Attention on Commodity Multilayer Information Spillover Network Dynamics** (2026-11-09, Score 8.0)
-   https://doi.org/10.1002/fut.70149
-   Suchbegriffe: asset allocation tail risk, commodity futures returns, currency returns predictability, return predictability futures, risk premium diversification, volatility risk premium
-   This study investigates how institutional investors' climate attention shapes multilayer information spillovers across commodity‑futures markets from 2014 to 2024. Using daily data for 27 commodity futures, this study examines how institutional climate change attention affects multilayer information spillovers across return, volatility, short‐term tail risk, and long‐term skewness risk within. The network topology reveals that fossil fuels act as primary risk emitters, with short‐term tail risk …
-
-5. **Prospect Theory and Currency Returns: Empirical Evidence** (2026-11-19, Score 7.9)
-   https://doi.org/10.1017/s0022109026103469
-   Suchbegriffe: carry strategy, commodity futures returns, currency returns predictability, return predictability futures, trading strategy out-of-sample, trend following
-   We empirically investigate the role of prospect theory in the foreign exchange market. A currency-level measure of prospect-theory value, constructed from the historical distribution of exchange rate returns, negatively forecasts future currency excess returns. A long–short strategy based on this measure yields approximately 5% per annum. Predictability is stronger when arbitrage is limited. Bank order flow is positively associated with prospect-theory value, with inter-dealer and proprietary tr…
-
-6. **Climate change uncertainty and the cross-section of green and brown returns** (2026-11-02, Score 7.6)
-   https://doi.org/10.1016/j.irfa.2026.105490
-   Suchbegriffe: asset allocation tail risk, risk premium diversification, seasonality returns, volatility risk premium
-   We investigate the risk premium associated with climate change uncertainty (CCU) in U.S. stock returns over 2015–2022. We employ multiple CCU proxies that capture media climate concerns, climate policy uncertainty, social-media climate attention, and google search intensity. We construct green and brown portfolios based on environmental scores, carbon intensity, and sectoral exposure to climate policy. These proxies capture distinct dimensions of climate uncertainty, while portfolio classificati…
-
-7. **Revisiting Momentum Through Dynamic Kernel Learning** (2026-11-10, Score 6.9)
-   https://doi.org/10.1111/eufm.70104
-   Suchbegriffe: currency returns predictability, risk premium diversification, trading strategy out-of-sample, volatility risk premium
-   This paper revisits momentum through a dynamic kernel framework that links return continuation to the speed at which return‐relevant shocks propagate through prices. Using nearly 60 years of US equity data, we estimate nonnegative and geometric kernels that govern how past returns are weighted over time. The estimated decay parameter rises sharply after 2000, indicating faster dissipation of return persistence and a shorter effective horizon for continuation, coinciding with the documented weake…
-
-8. **The formation and evolution of financing fragility: A hidden Markov analysis of thematic investment booms** (2026-11-04, Score 6.8)
-   https://doi.org/10.1016/j.najef.2026.102746
-   Suchbegriffe: asset allocation tail risk, trading strategy out-of-sample, trend following, volatility risk premium
-   This study develops a financial-statement framework for identifying financing fragility at the firm level during thematic investment booms. We define financing fragility as persistent financing–fundamentals decoupling: repeated reliance on external capital accompanied by weak operating cash generation, limited liquidity support, and slow fundamental improvement. Using quarterly observations for publicly traded renewable-energy firms, we estimate a four-state Gaussian hidden Markov model on 2010–…
-
-9. **Thermodynamic Quantum Field Theory for Market Regime Detection: A Hierarchical, Out-of-Sample Diagnostic Framework** (2026-11-10, Score 6.1)
-   https://doi.org/10.21203/rs.3.rs-11356752/v1
-   Suchbegriffe: asset allocation tail risk, trading strategy out-of-sample, volatility risk premium
-   We propose a Thermodynamic Quantum Field Theory (ThermoQFT) framework for detecting, quantifying, and trading market regime transitions. Rather than modeling prices as stochastic diffusions in fixed potential wells, ThermoQFT treats the joint system of price, volatility, and liquidity as a non-equilibrium thermodynamic medium with a slowly-varying effective temperature T^* (t), a critical-temperature curve T_"curve" (t), and an activation barrier U(t) in the sense of Kramers. The framework is or…
-
-10. **Do Amenities Enhance the Value of Office Buildings? Dynamic Causal Impact of Modern Retrofitting** (2026-10-31, Score 5.9)
-   https://doi.org/10.2478/remav-2027-0002
-   Suchbegriffe: risk premium diversification, trend following
-   The post-pandemic shift to hybrid work has redefined tenant demand, turning offices from mere workspaces into collaborative, experiential hubs. Aging properties now face an obsolescence trilemma: retrofit, convert, or decline economically. Within the global “flight to quality” trend favoring modern, higher-standard space, this study quantifies the economic impact of building modernization. Using shared tenant lounge installation as a proxy for comprehensive modernization packages, we estimate it…
-
-11. **Private Investment and Public Investment: Total Macroeconomic Rates of Return and Global Balances in the OECD** (2026-11-11, Score 5.8)
+5. **Private Investment and Public Investment: Total Macroeconomic Rates of Return and Global Balances in the OECD** (2026-11-11, Score 5.8)
    https://doi.org/10.1002/ijfe.70331
    Suchbegriffe: trading strategy out-of-sample, trend following
    This paper studies the macroeconomic rates of return (MRRs) on public and private investment, defined as annualised dynamic output multipliers estimated from expanding‐window vector autoregressions, and their association with time‐varying trade‐balance and budget‐balance slopes in 16 OECD countries over 1980–2022. The slopes of exports on imports and of revenues on expenditures are estimated with varying‐coefficients method and read as weak‐sustainability indicators. Public investment displays h…
 
-12. **Efficient Trading With Price Impact** (2026-11-16, Score 5.5)
+6. **Efficient Trading With Price Impact** (2026-11-16, Score 5.6)
    https://doi.org/10.1111/mafi.70066
    Suchbegriffe: asset allocation tail risk, trading strategy out-of-sample, transaction costs backtest
    This paper studies how to compute trading strategies that trade off expected returns, risk, and the trading costs generated by price impact in an efficient manner. For a general model where impact is nonlinear and decays gradually, we show that the performance of linear feedback policies can still be computed in closed form. These are optimal for linear impact and linear decay dynamics only. However, when the linear impact parameters are optimized for the nonlinear impact model at hand, then the…
 
-13. **Semantic Shift and the Cross‐Section of Stock Returns in China** (2026-11-04, Score 5.1)
-   https://doi.org/10.1111/fire.70090
-   Suchbegriffe: anomaly post-publication, carry strategy, volatility risk premium
-   This paper studies the role of linguistic instability, which we term the semantic shift, in explaining the cross section of expected stock returns. Using 3 million news articles from over 500 media outlets spanning 2010 to 2024, we construct a monthly semantic shift measure for each firm via a pre‐trained large language model in China. Empirically, we find a robust and significant return spread for low‐minus‐high semantic shift portfolio, with a monthly excess return as high as 1.39% after contr…
+7. **Valuing the Invisible: Consequences of Institutional Investors' Climate Change Attention on Commodity Multilayer Information Spillover Network Dynamics** (2026-11-09, Score 5.0)
+   https://doi.org/10.1002/fut.70149
+   Suchbegriffe: asset allocation tail risk, commodity futures returns, currency returns predictability, return predictability futures, risk premium diversification, volatility risk premium
+   This study investigates how institutional investors' climate attention shapes multilayer information spillovers across commodity‑futures markets from 2014 to 2024. Using daily data for 27 commodity futures, this study examines how institutional climate change attention affects multilayer information spillovers across return, volatility, short‐term tail risk, and long‐term skewness risk within. The network topology reveals that fossil fuels act as primary risk emitters, with short‐term tail risk …
 
-14. **Riding a bubble: a study of market-timing trading strategies** (2026-11-17, Score 4.8)
+8. **Riding a bubble: a study of market-timing trading strategies** (2026-11-17, Score 4.9)
    https://doi.org/10.1080/14697688.2026.2757149
    Suchbegriffe: risk premium diversification, trading strategy out-of-sample, transaction costs backtest
    This paper characterizes the probability distribution of local martingale price bubble processes in order to construct profitable trading strategies which exploit price bubble dynamics. Various such market-timing trading strategies are identified, all are based on the idea of ‘riding a bubble’ by holding a stock during a bubbly period until the time when the bubble's magnitude hits a predetermined barrier. We study these market-timing trading strategies via both simulations and back-tests using …
 
-15. **Why risk‐based premiums will not close the catastrophe protection gap: Conventional pricing, reinsurance capacity, and public scheme design** (2026-11-13, Score 4.7)
-   https://doi.org/10.1111/rmir.70051
-   Suchbegriffe: asset allocation tail risk, insurance-linked securities catastrophe bonds, risk premium diversification
-   Only about one‐fifth to one‐quarter of the economic losses caused by natural catastrophes in the European Union are insured, and the gap is widening as climate‐related losses grow. EIOPA and the ECB have proposed an EU‐level scheme combining a public–private reinsurance pool, funded by risk‐based premiums, with a public disaster fund. This paper asks whether risk‐based pricing at a public layer can close a gap that risk‐based pricing at the private layer has not. The capital‐market‐imperfections…
+9. **Linguistic Bridge: The Impact of New Official Languages on International Trade** (2026-10-31, Score 4.6)
+   https://doi.org/10.1111/twec.70154
+   Suchbegriffe: trading strategy out-of-sample, trend following
+   We estimate the effect of official language adoption on bilateral exports using a difference‐in‐differences design that exploits 49 policy changes across 31 countries (1996–2019). With exporter‐year, importer‐year and country‐pair fixed effects, PPML estimates imply that sharing a newly adopted official language increases exports by 20.6%. Event studies show no pre‐trends, and placebo tests suggest the effect is unlikely to reflect spurious correlation. The effect is concentrated in communicatio…
+
+10. **Alaali Investment Risk-Return Model (AIRRM): An Integrated Multi-Dimensional Measure of Risk-Adjusted Investment Performance** (2026-11-12, Score 4.5)
+   https://doi.org/10.30560/rfm.v7n2p50
+   Suchbegriffe: risk premium diversification, volatility risk premium
+   Introduction: Conventional risk-adjusted performance measures provide transparent mechanisms for relating investment returns to risk but typically represent risk through selected dimensions such as total volatility or systematic market exposure. Although subsequent literature has incorporated additional dimensions, including downside and liquidity risks, these developments remain distributed across specialized measurement approaches. This leaves an integration gap concerning the joint representa…
+
+11. **Forward Return Expectations** (2026-11-03, Score 4.4)
+   https://doi.org/10.1093/rfs/hhag096
+   Suchbegriffe: currency returns predictability, return predictability futures, volatility risk premium
+   We measure investors’ short- and long-term stock-return expectations using both options and survey data. These expectations at different horizons reveal what investors think their own short-term expectations will be in the future, or forward return expectations. Across data sources, investors’ forward return expectations are countercyclical, especially when measured as forward risk premiums. This countercyclical variation is, however, excessive, as changes in forward return expectations are too …
+
+12. **Revisiting Momentum Through Dynamic Kernel Learning** (2026-11-10, Score 3.9)
+   https://doi.org/10.1111/eufm.70104
+   Suchbegriffe: currency returns predictability, risk premium diversification, trading strategy out-of-sample, volatility risk premium
+   This paper revisits momentum through a dynamic kernel framework that links return continuation to the speed at which return‐relevant shocks propagate through prices. Using nearly 60 years of US equity data, we estimate nonnegative and geometric kernels that govern how past returns are weighted over time. The estimated decay parameter rises sharply after 2000, indicating faster dissipation of return persistence and a shorter effective horizon for continuation, coinciding with the documented weake…
+
+13. **Continuous-time optimal execution and utility-based statistical arbitrage in a Markovian environment** (2026-11-05, Score 3.3)
+   https://doi.org/10.1080/14697688.2026.2746476
+   Suchbegriffe: carry strategy, return predictability futures, trading strategy out-of-sample
+   This paper examines a continuous-time execution problem for a risk-averse large trader in the presence of temporary, permanent, and transient market impacts as well as an exogenous, stochastic factor that affects the financial asset price. The stochastic factor, which we refer to as the Markovian environment, is described by a generalized Ornstein–Uhlenbeck (OU) process. The problem is formulated as a continuous-time stochastic control problem over a finite horizon. By analyzing the associated H…
+
+14. **Direct Indexing or Long–Short? Finding the Leverage Sweet Spot in Tax-Managed Equities** (2026-11-03, Score 3.3)
+   https://doi.org/10.3905/jbis.2026.017
+   Suchbegriffe: carry strategy, trading strategy out-of-sample, transaction costs backtest
+   Direct indexing and tax-managed long–short equity strategies seek to improve after-tax outcomes through tax deferral. Both can be powerful wealth management tools. Which approach is best suited to a particular investor depends on their willingness to bear various risks, specific tax circumstances, and overall portfolio composition. We propose a framework to help investors decide when to use direct indexing and when to add leverage using a long–short strategy. The analysis shows that tax-managed …
+
+15. **Break-Adjusted GARCH Versus Deep Learning: Multi-Horizon Volatility Forecasts for Kenyan Equity, Currency and Global Oil Markets** (2026-11-11, Score 3.2)
+   https://doi.org/10.20944/preprints202611.1124.v1
+   Suchbegriffe: asset allocation tail risk, bitcoin returns predictability, commodity futures returns, currency returns predictability, return predictability futures
+   
+
+## Archiv-Fenster: 2026-06-29 bis 2026-10-27 (rollierend, naechster Lauf geht weiter zurueck) (222 Treffer, Top 15)
+
+1. **Financialization and the drivers of commodity futures returns** (2026-07-04, Score 24.9)
+   https://doi.org/10.1016/j.jbankfin.2026.107772
+   Suchbegriffe: commodity futures returns
+   We study how financialization changed the informativeness of drivers for commodity futures returns. Based on a broad set of commodity futures, we show that the predictive power of fundamental, financial, and uncertainty variables for commodity returns varies substantially across different stages of financialization. We relate the changing informativeness of the drivers to the presence of financial hedgers, who use commodity exposure for portfolio diversification. Using the highly financialized c…
+
+2. **The Deflated Sharpe Ratio: A Unified Framework for Search-Adjusted Performance Inference** (2026-09-26, Score 18.7)
+   https://doi.org/10.3905/jpm.2026.070
+   Suchbegriffe: deflated Sharpe ratio
+   Investment research is a search process: Researchers compare factors, model specifications, machine learning designs, parameter choices, trading rules, and managers, and then they focus on the strongest result. The winner of that search cannot be evaluated as though it had been specified in advance. The Deflated Sharpe Ratio (DSR) addresses this fundamental selection problem by judging reported performance against what the research process itself could have produced without skill. We unify the p…
+
+3. **Lost in the multiverse: Methodological uncertainty in studying global equity returns** (2026-07-06, Score 9.4)
+   https://doi.org/10.1016/j.jbankfin.2026.107775
+   Suchbegriffe: anomaly post-publication, commodity futures returns, currency returns predictability, return predictability futures, seasonality returns
+   We examine methodological uncertainty in studies of the cross-section of country equity returns, analyzing 15 predictors across up to 13,824 research implementations. Varying nine key design choices, we find that many classic signals—such as momentum, beta, or idiosyncratic risk—are surprisingly fragile. Setups emphasizing small, segmented countries enhance performance, while those focused on liquid, investable markets tend to weaken it. Applying bootstrap and out-of-sample tests, only a few fac…
+
+4. **A new set of model-free volatility and asymmetry indicators for the European Oil & Gas market** (2026-09-14, Score 8.9)
+   https://doi.org/10.1016/j.iref.2026.105810
+   Suchbegriffe: asset allocation tail risk, commodity futures returns, return predictability futures, seasonality returns, volatility risk premium
+   This paper develops, for the first time, a set of model-free option-implied risk indicators for the STOXX Europe 600 Oil & Gas index. Specifically, we construct a volatility index, two Corridor Implied Volatility measures that separately capture upside and downside risk, and a Risk Asymmetry Index. We investigate whether these forward-looking indicators contain information about subsequent 30-day returns of the STOXX Europe 600 Oil & Gas index. The empirical results show that the volatility-base…
+
+5. **When GARCH is not enough: Volatility dynamics and extreme tail risk in coffee commodity markets** (2026-08-20, Score 8.2)
+   https://doi.org/10.1016/j.iref.2026.105767
+   Suchbegriffe: commodity futures returns, seasonality returns, volatility risk premium
+   Standard risk models struggle with commodity markets. This paper asks whether that limitation holds for a listed agricultural commodity ETC, and whether semi-parametric methods can overcome it. Using nearly twenty years of daily closing prices from the WisdomTree Coffee ETC (COFF.MI; ISIN: JE00BN7KB557), listed on Borsa Italiana from September 2006 to March 2026, we characterise the statistical and risk properties of a financialised agricultural commodity instrument. The price series conforms to…
+
+6. **Asymmetric Reversals** (2026-10-01, Score 7.0)
+   https://doi.org/10.3386/w35840
+   Suchbegriffe: anomaly post-publication, commodity futures returns, return predictability futures, seasonality returns
+   Short-term return reversal is one of the most robust asset-pricing anomalies, and is commonly linked to liquidity provision. We decompose individual firm stock returns into two distinct components: SYS, the component of returns that can be linked to systematic risk and public information releases; and an orthogonal residual RES.The RES component reverses, while the SYS component exhibits continuation. Moreover, the residual reversals are highly asymmetric: positive residual shocks reverse much m…
+
+7. **A Century of Stock Market Liquidity and Trading Costs** (2026-10-27, Score 6.7)
+   https://doi.org/10.1111/fima.70074
+   Suchbegriffe: anomaly post-publication, seasonality returns, trading strategy out-of-sample
+   I assemble and examine an annual time series of bid–ask spreads on Dow Jones stocks from 1900 to 2000 and average commission rates for trading NYSE stocks since 1925. Spreads are cyclical, especially during periods of market turmoil. The sum of half‐spreads and one‐way commissions, multiplied by annual turnover, estimates the aggregate cost of trading and drives a wedge between gross and net equity returns. This difference explains only a small part of the observed equity premium, though I show …
+
+8. **Looking Under the Hood of Commodity Currency Predictability** (2026-10-23, Score 6.3)
+   https://doi.org/10.1287/mnsc.2024.07249
+   Suchbegriffe: currency returns predictability
+   This paper revisits the exchange rate predictability of commodity currencies through the lens of market efficiency. Focusing on currencies with strong contemporaneous exposure to commodity prices, we show that changes in country-specific commodity export or import prices predict exchange rate fluctuations both in sample and out of sample. We establish four empirical facts: (i) the sign of the predictive relationship runs counter to standard risk-based explanations; (ii) predictability is concent…
+
+9. **Cryptocurrency as an Investable Asset Class: Coming of Age** (2026-08-10, Score 6.3)
+   https://doi.org/10.1146/annurev-financial-111524-010949
+   Suchbegriffe: asset allocation tail risk, bitcoin returns predictability, commodity futures returns, currency returns predictability, return predictability futures
+   We organize existing empirical regularities of cryptocurrencies into seven stylized facts and analyze cryptocurrencies through the lens of empirical asset pricing. We find important similarities to traditional markets—risk-adjusted performance so far is broadly comparable, and the cross section of returns can be summarized by a small set of factors. However, cryptocurrency also has its own distinct character: Jumps are frequent and large, and blockchain information helps drive prices. This commo…
+
+10. **Quantifying the Determinants of the US Treasury Term Premium: Theory and Empirical Results** (2026-07-03, Score 6.1)
+   https://doi.org/10.3905/jfi.2026.012
+   Suchbegriffe: risk premium diversification, volatility risk premium
+   When considering the trade-off between equities and government securities in active or passive investment management, important inputs are the expected rates of return on equity and Treasury bonds of differing maturities, the volatilities of those assets, and the correlation of their returns. This article develops a portfolio-theoretic framework for understanding the determinants of the US Treasury term premium, which is defined as the excess rate of return on the US Treasury portfolio relative …
+
+11. **Expected market risk premiums in the international cross-section** (2026-07-30, Score 6.0)
+   https://doi.org/10.1016/j.jimonfin.2026.103641
+   Suchbegriffe: currency returns predictability, volatility risk premium
+   This paper provides the first systematic international examination of option-implied lower bounds on the expected market risk premium (EMRP). Using the Chabi-Yo and Loudis (2020) bound as our primary measure, we apply the Back et al. (2022) validity and tightness tests to 15 international stock markets and find that the bound is both valid and tight at the one-month horizon in 12 of these markets, supporting its use as an unbiased proxy for expected returns. Using these validated forward-looking…
+
+12. **Industry Distress Anomaly** (2026-07-01, Score 5.8)
+   https://doi.org/10.3386/w35513
+   Suchbegriffe: anomaly post-publication
+   We document a robust industry-level distress anomaly in which more distressed industries earn significantly lower expected equity returns. The anomaly is distinct from the firm-level distress anomaly (Campbell, Hilscher and Szilagyi, 2008). It remains significant after controlling for firm-level distress but disappears in placebo industries formed by randomly reshuffling firms across actual industries. Both theoretically and empirically, we show that competition-distress feedback amplifies the e…
+
+13. **Flow Diversification** (2026-09-29, Score 5.4)
+   https://doi.org/10.1017/s0022109026103172
+   Suchbegriffe: currency returns predictability, return predictability futures, risk premium diversification
+   We measure flow diversification in mutual funds using the cross-sectional correlation of daily flows across investor clienteles. Greater flow diversification is associated with lower future flow volatility, smaller subsequent outflows, and lower cash holdings. We decompose flow correlation into predictable and unexpected components. Unexpectedly low flow correlation is associated with higher post-outflow fund returns, mitigating outflow-induced externalities on incumbent shareholders. Flow diver…
+
+14. **Optimal Currency Strategies Under Deviations From Interest Parity** (2026-07-01, Score 5.3)
+   https://doi.org/10.3386/w35498
+   Suchbegriffe: carry strategy, currency returns predictability, return predictability futures
+   This paper examines optimal currency demands for global equity and bond investors in a large cross-section of developed and emerging markets over the 1975-2023 period. It extends the framework of Campbell et al. (2010) by incorporating both optimal portfolio-risk minimizing currency exposures, accounting for empirically measured hedging costs arising from deviations of Covered Interest Parity (CIP), and optimal expected-return-driven currency demands based on non-zero expected excess currency re…
+
+15. **Determinants of wash trading in major cryptoexchanges** (2026-07-08, Score 4.8)
+   https://doi.org/10.1016/j.irfa.2026.105283
+   Suchbegriffe: anomaly post-publication, bitcoin returns predictability, return predictability futures, trading strategy out-of-sample
+   We investigate a crypto-market-wide phenomenon of wash trading that affects exchange integrity and the accuracy of liquidity claims. We examine four leading cryptocurrencies using a dataset that spans from November 15, 2020, to January 31, 2022. We employ two detection approaches to assess the extent of wash trading: a trade-size roundness metric and a Benford’s law-based deviation metric. We examine more than 40 different explanatory variables, including blockchain and cryptocurrency measures, …
